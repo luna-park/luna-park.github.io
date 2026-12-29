@@ -63,3 +63,7 @@ small {padding:4px 8px;font-size:12px}
 }
 
 
+@media(min-width:741px){
+  .grid article:last-child:nth-child(odd) {grid-column:1/-1;flex-direction:row}
+  .grid article:last-child:nth-child(odd) button {width:calc(50% - 13px)}
+}
